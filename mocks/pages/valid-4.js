@@ -1,5 +1,4 @@
 export default {
-  view: 'Test.tsx',
-  path: '*',
+  view: 'Response.tsx',
   status: 201,
 }
