@@ -2,5 +2,15 @@
   "extends": ["kvalita/biome", "kvalita/biome-library"],
   "files": {
     "includes": ["**", "!src/mocks"]
-  }
+  },
+  "overrides": [
+    {
+      "includes": ["**"],
+      "plugins": ["./node_modules/kvalita/configs/biome/plugins/useRegexExec.grit"]
+    },
+    {
+      "includes": ["**/*.test.ts", "**/*.test.tsx"],
+      "plugins": ["./node_modules/kvalita/configs/biome/plugins/useValueNameUrl.grit"]
+    }
+  ]
 }

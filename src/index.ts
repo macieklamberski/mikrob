@@ -89,7 +89,7 @@ export const loadModule = async <T>(
 export const loadMarkdown = async (filePath: string): Promise<PageDefinition | undefined> => {
   try {
     const file = (await import(filePath, { with: { type: 'text' } })).default
-    const match = file.match(frontMatterRegex)
+    const match = frontMatterRegex.exec(file)
 
     if (!match) {
       return showWarn(filePath, locale.markdownNotCorrectFormat)
