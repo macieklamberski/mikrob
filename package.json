@@ -26,8 +26,8 @@
     "prepare": "lefthook install"
   },
   "dependencies": {
-    "@types/node": "^26.6.11",
-    "hono": "^4.13.23"
+    "@types/node": "^26.6.12",
+    "hono": "^5.0.1"
   },
   "devDependencies": {
     "@types/bun": "^1.4.5",
